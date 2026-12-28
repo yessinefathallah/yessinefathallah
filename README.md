@@ -2,7 +2,7 @@
 
 **English** · [Deutsch](#deutsch)
 
-[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yassine-fathallah-066938297/) · [Contact](https://portfolioo-chi-nine.vercel.app/#contact)
+[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yessine-fathallah-066938297/) · [Contact](https://portfolioo-chi-nine.vercel.app/#contact)
 
 I’m looking for an **Ausbildung zum Fachinformatiker für Anwendungsentwicklung** in Germany. I’m based in Sousse, Tunisia, and can relocate anywhere in Germany for the earliest available start.
 
@@ -40,7 +40,7 @@ Since October 2025, I’ve volunteered with the **Tunisian Red Crescent** in Sou
 
 **Hallo, ich bin Yessine Fathallah.**
 
-[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yassine-fathallah-066938297/) · [Kontakt](https://portfolioo-chi-nine.vercel.app/#contact)
+[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yessine-fathallah-066938297/) · [Kontakt](https://portfolioo-chi-nine.vercel.app/#contact)
 
 Ich suche zum nächstmöglichen Zeitpunkt einen **Ausbildungsplatz als Fachinformatiker für Anwendungsentwicklung**. Ich lebe in Sousse, Tunesien, und bin für die Ausbildung bundesweit umzugsbereit.
 
