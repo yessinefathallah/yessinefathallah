@@ -2,27 +2,35 @@
 
 **English** · [Deutsch](#deutsch)
 
-I’m looking for a software development apprenticeship in Germany (**Ausbildung zum Fachinformatiker für Anwendungsentwicklung**). I’d like to start as soon as possible.
+[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yassine-fathallah-066938297/) · [Contact](https://portfolioo-chi-nine.vercel.app/#contact)
 
-I build web applications with React and Node.js. My REST API, for example, distinguishes between an invalid email address and one that’s already registered. Automated tests cover both cases.
+I’m looking for an **Ausbildung zum Fachinformatiker für Anwendungsentwicklung** in Germany. I’m based in Sousse, Tunisia, and can relocate anywhere in Germany for the earliest available start.
+
+I like finding out why things break. Tracing a fault in a scooter’s wiring taught me a habit I use when debugging code, too. I start with the smallest part I can test and work my way back to the cause.
 
 ## Selected projects
 
-| Project | What it does |
+| Project | What I built |
 | --- | --- |
-| [Users API](https://github.com/yessinefathallah/express-users-api) | Manages user records with Express and MongoDB, validates input and handles errors centrally |
-| [Movie Explorer](https://github.com/yessinefathallah/react-movie-explorer) | Filters movies by title and rating and uses React Router to open a trailer page for each movie |
-| [Task List](https://github.com/yessinefathallah/redux-task-list) | Uses Redux Toolkit to manage tasks and filter them by completion status |
+| [Nafas · Live store](https://nafas-engh.onrender.com/) | I built a storefront with React and TypeScript where customers can personalize products with their own images, save favorites and place orders. |
+| [Stackfit · My merged pull request](https://github.com/Aminehamad05/Stackfit/pull/1) | In a four-person hackathon team, I built React dashboard components, fixed a bug that prevented students from saving their learning plans and updated the Dockerfile so npm could find the API workspace. |
+| [Users API](https://github.com/yessinefathallah/express-users-api) | I built an Express and MongoDB API and wrote integration tests for invalid input and duplicate email addresses. |
+| [Movie Explorer](https://github.com/yessinefathallah/react-movie-explorer) | I added filters for movie titles and ratings and used React Router to give each trailer its own page. |
+| [Task List](https://github.com/yessinefathallah/redux-task-list) | I used Redux Toolkit to track tasks and filter them by completion status. |
 
 ## Skills
 
-- **Frontend** · HTML, CSS, JavaScript, React
-- **Backend and database** · Node.js, Express, MongoDB
-- **Version control** · Git
+- **Frontend** · HTML, CSS, JavaScript, TypeScript, React, Redux Toolkit, Tailwind CSS
+- **Backend and data** · Node.js, Express, REST APIs, Python, PHP, MongoDB, SQL, MySQL, PostgreSQL
+- **Tools and testing** · Git, GitHub, Docker, Docker Compose, Playwright
 
-I’m currently studying German at B1 level.
+## Training and volunteering
 
-[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [Contact](https://portfolioo-chi-nine.vercel.app/contact)
+I earned the **Software Development Bootcamp with AI skills** certificate at GOMYCODE. We worked in sprints and reviewed each other’s code.
+
+Since October 2025, I’ve volunteered with the **Tunisian Red Crescent** in Sousse. I support local community projects and completed certified training in public speaking and teamwork.
+
+**Languages** · German (attending a B1.2 course), English (C1, EF SET 64/100), French (intermediate), Arabic (native)
 
 ---
 
@@ -32,24 +40,32 @@ I’m currently studying German at B1 level.
 
 **Hallo, ich bin Yessine Fathallah.**
 
-Ich suche **zum nächstmöglichen Zeitpunkt** einen Ausbildungsplatz als **Fachinformatiker für Anwendungsentwicklung**.
+[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/yassine-fathallah-066938297/) · [Kontakt](https://portfolioo-chi-nine.vercel.app/#contact)
 
-Ich entwickle Webanwendungen mit React und Node.js. Meine REST-API unterscheidet zum Beispiel zwischen einer ungültigen E-Mail-Adresse und einer bereits vergebenen Adresse. Automatisierte Tests prüfen beide Fälle.
+Ich suche zum nächstmöglichen Zeitpunkt einen **Ausbildungsplatz als Fachinformatiker für Anwendungsentwicklung**. Ich lebe in Sousse, Tunesien, und bin für die Ausbildung bundesweit umzugsbereit.
+
+Ob bei der Elektrik eines Rollers oder im eigenen Code – ich will verstehen, warum etwas nicht funktioniert. Ich prüfe zuerst den kleinsten Teil, den ich einzeln testen kann, und grenze die Ursache Schritt für Schritt ein.
 
 ### Ausgewählte Projekte
 
-| Projekt | Funktionen |
+| Projekt | Mein Beitrag |
 | --- | --- |
-| [Users API](https://github.com/yessinefathallah/express-users-api) | Benutzerdaten mit Express und MongoDB verwalten, Eingaben prüfen und Fehler zentral behandeln |
-| [Movie Explorer](https://github.com/yessinefathallah/react-movie-explorer) | Filme nach Titel und Bewertung filtern und mit React Router zur Trailerseite wechseln |
-| [Task List](https://github.com/yessinefathallah/redux-task-list) | Aufgaben mit Redux Toolkit verwalten und nach ihrem Status filtern |
+| [Nafas · Zum Onlineshop](https://nafas-engh.onrender.com/) | Mit React und TypeScript habe ich einen Shop entwickelt, in dem Kunden Produkte mit eigenen Bildern gestalten, Favoriten speichern und Bestellungen aufgeben können. |
+| [Stackfit · Mein Pull Request](https://github.com/Aminehamad05/Stackfit/pull/1) | Im vierköpfigen Hackathon-Team habe ich React-Komponenten für das Dashboard entwickelt, einen Fehler beim Speichern von Lernplänen behoben und das Dockerfile so angepasst, dass npm den API-Workspace erkennt. |
+| [Users API](https://github.com/yessinefathallah/express-users-api) | Ich habe eine API mit Express und MongoDB entwickelt und mit Integrationstests geprüft, wie sie auf ungültige Eingaben und doppelte E-Mail-Adressen reagiert. |
+| [Movie Explorer](https://github.com/yessinefathallah/react-movie-explorer) | Ich habe Filter für Filmtitel und Bewertungen eingebaut und mit React Router für jeden Trailer eine eigene Seite erstellt. |
+| [Task List](https://github.com/yessinefathallah/redux-task-list) | Mit Redux Toolkit habe ich die Aufgabenverwaltung und den Filter für offene und erledigte Aufgaben umgesetzt. |
 
 ### Kenntnisse
 
-- **Frontend** · HTML, CSS, JavaScript, React
-- **Backend und Datenbank** · Node.js, Express, MongoDB
-- **Versionsverwaltung** · Git
+- **Frontend** · HTML, CSS, JavaScript, TypeScript, React, Redux Toolkit, Tailwind CSS
+- **Backend und Datenbanken** · Node.js, Express, REST-APIs, Python, PHP, MongoDB, SQL, MySQL, PostgreSQL
+- **Werkzeuge und Tests** · Git, GitHub, Docker, Docker Compose, Playwright
 
-Ich lerne derzeit Deutsch auf B1-Niveau.
+### Weiterbildung und Ehrenamt
 
-[Portfolio](https://portfolioo-chi-nine.vercel.app/) · [Kontakt](https://portfolioo-chi-nine.vercel.app/contact)
+Bei GOMYCODE habe ich das Zertifikat **„Software Development Bootcamp with AI skills“** erworben. Wir haben in Sprints gearbeitet und gegenseitig unseren Code geprüft.
+
+Seit Oktober 2025 engagiere ich mich beim **Tunesischen Roten Halbmond** in Sousse. Ich unterstütze lokale Hilfsaktionen und habe eine zertifizierte Schulung in Rhetorik und Teamarbeit absolviert.
+
+**Sprachen** · Deutsch (derzeit im B1.2-Kurs), Englisch (C1, EF SET 64/100), Französisch (Mittelstufe), Arabisch (Muttersprache)
